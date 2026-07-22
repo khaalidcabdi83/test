@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Founder Profile | Khaalid Online Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .founder-profile {
+            background: white;
+            border-radius: 20px;
+            box-shadow: var(--box-shadow);
+            overflow: hidden;
+            display: flex;
+            margin-bottom: 4rem;
+        }
+        .founder-image {
+            flex: 0 0 400px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-green));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .founder-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.9;
+            mix-blend-mode: multiply;
+            filter: grayscale(20%) contrast(1.2);
+        }
+        .founder-info {
+            padding: 50px;
+            flex: 1;
+        }
+        .founder-name {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 5px;
+        }
+        .founder-title {
+            font-size: 1.2rem;
+            color: var(--primary-green);
+            font-weight: 500;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .quote {
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #495057;
+            border-left: 4px solid var(--primary-green);
+            padding-left: 20px;
+            margin: 30px 0;
+            font-family: Georgia, serif;
+        }
+        
+        @media (max-width: 900px) {
+            .founder-profile {
+                flex-direction: column;
+            }
+            .founder-image {
+                flex: none;
+                height: 400px;
+            }
+            .founder-info {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-shopping-cart"></i>
+                <div>Khaalid <span>Store</span></div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="founder.html" class="nav-link active">Founder</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="cart-icon"><i class="fas fa-shopping-bag"></i><span class="badge">0</span></a>
+                <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner" style="background: linear-gradient(135deg, rgba(10, 88, 202, 0.9), rgba(25, 135, 84, 0.8)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;">
+        <div class="container">
+            <h1>Meet The Founder</h1>
+            <p>The vision and leadership behind Khaalid Online Store</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="founder-profile">
+            <div class="founder-image">
+                <!-- Using a professional placeholder for founder image -->
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Khaalid Cabdi Cabdulle">
+            </div>
+            
+            <div class="founder-info">
+                <h2 class="founder-name">Khaalid Cabdi Cabdulle</h2>
+                <div class="founder-title">Founder & CEO</div>
+                
+                <p>Khaalid Cabdi Cabdulle is a visionary entrepreneur and technologist dedicated to transforming the digital commerce landscape. With a profound understanding of modern technology and market dynamics, Khaalid established the Khaalid Online Store to bridge the gap between premium global products and local consumers.</p>
+                
+                <div class="quote">
+                    "My vision is to simplify internet commerce, building a transparent and highly secure ecosystem. Our goal is to create a trusted platform that eliminates obstacles to online trade and actively contributes to the growth of the digital economy."
+                </div>
+                
+                <p>As a student of technology and business, Khaalid brings a fresh perspective to problem-solving. He strongly believes that e-commerce is not merely about transactions, but about building lasting connections globally. Through strategic innovation and a customer-first mindset, he continues to steer the platform towards becoming a market leader.</p>
+                
+                <div class="social-links mt-4" style="gap: 20px;">
+                    <a href="#" style="background: #0A58CA;"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" style="background: #1DA1F2;"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Khaalid Online Store. Designed for Academic Project.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

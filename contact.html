@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Khaalid Online Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-shopping-cart"></i>
+                <div>Khaalid <span>Store</span></div>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="founder.html" class="nav-link">Founder</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" class="cart-icon"><i class="fas fa-shopping-bag"></i><span class="badge">0</span></a>
+                <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner" style="background: linear-gradient(135deg, rgba(10, 88, 202, 0.9), rgba(25, 135, 84, 0.8)), url('https://images.unsplash.com/photo-1516387938699-a93567ec168e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our friendly support team</p>
+        </div>
+    </div>
+
+    <div class="container" style="margin-bottom: 5rem;">
+        <div class="contact-container" style="display: flex; flex-wrap: wrap; gap: 40px; padding: 0; overflow: hidden; max-width: 1000px;">
+            <!-- Contact Info -->
+            <div style="flex: 1; min-width: 300px; background: var(--primary-blue); color: white; padding: 40px;">
+                <h3 style="color: white; margin-bottom: 30px;">Contact Information</h3>
+                <p style="margin-bottom: 20px;">We're open for any suggestion or just to have a chat.</p>
+                
+                <div class="d-flex align-items-center mb-4" style="gap: 15px;">
+                    <div style="width: 40px; height: 40px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; justify-content: center; align-items: center;">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <strong>Address:</strong><br>
+                        Mogadishu, Somalia
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center mb-4" style="gap: 15px;">
+                    <div style="width: 40px; height: 40px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; justify-content: center; align-items: center;">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <strong>Phone:</strong><br>
+                        +252 61 XXXXXXX
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center mb-4" style="gap: 15px;">
+                    <div style="width: 40px; height: 40px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; justify-content: center; align-items: center;">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <strong>Email:</strong><br>
+                        info@khaalidstore.com
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div style="flex: 1.5; min-width: 300px; padding: 40px;">
+                <h3 style="color: var(--primary-green); margin-bottom: 20px;">Send Us a Message</h3>
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Message Sent Successfully!');">
+                    <div class="d-flex gap-2" style="flex-wrap: wrap; margin-bottom: 1.5rem;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div style="flex: 1; min-width: 200px;">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Subject</label>
+                        <input type="text" class="form-control" placeholder="How can we help?" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Khaalid Online Store. Designed for Academic Project.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

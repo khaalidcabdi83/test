@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Khaalid Online Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-shopping-cart"></i>
+                <div>Khaalid <span>Store</span></div>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link active">Products</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="founder.html" class="nav-link">Founder</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="badge">0</span>
+                </a>
+                <a href="auth.html" class="btn btn-primary d-none d-md-inline" style="padding: 8px 20px; font-size: 0.9rem;">Login</a>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <div class="page-banner">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Browse our extensive collection of high-quality items</p>
+        </div>
+    </div>
+
+    <!-- Products Content -->
+    <section class="container mb-4">
+        <!-- Categories Filter (Visual only) -->
+        <div class="d-flex justify-content-between align-items-center mb-4" style="flex-wrap: wrap;">
+            <div class="d-flex gap-2" style="overflow-x: auto; padding-bottom: 10px;">
+                <button class="btn btn-primary">All</button>
+                <button class="btn btn-outline" style="border-color: #dee2e6; color: var(--dark);">Electronics</button>
+                <button class="btn btn-outline" style="border-color: #dee2e6; color: var(--dark);">Fashion</button>
+                <button class="btn btn-outline" style="border-color: #dee2e6; color: var(--dark);">Home</button>
+            </div>
+            <div>
+                <select class="form-control" style="width: auto; min-width: 200px;">
+                    <option>Sort by: Featured</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Newest Arrivals</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Catalog Grid -->
+        <div class="products-grid">
+            <!-- Products repeating -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&w=400&q=80" alt="Smart Watch" class="product-img">
+                <div class="product-info">
+                    <div class="product-category">Electronics</div>
+                    <h3 class="product-title">Apple Watch Series 8</h3>
+                    <div class="product-price">$399.00</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-primary w-100 btn-add-cart">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&w=400&q=80" alt="Headphones" class="product-img">
+                <div class="product-info">
+                    <div class="product-category">Audio</div>
+                    <h3 class="product-title">Sony WH-1000XM4</h3>
+                    <div class="product-price">$348.00</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-primary w-100 btn-add-cart">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?ixlib=rb-4.0.3&w=400&q=80" alt="Earbuds" class="product-img">
+                <div class="product-info">
+                    <div class="product-category">Audio</div>
+                    <h3 class="product-title">AirPods Pro</h3>
+                    <div class="product-price">$249.00</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-primary w-100 btn-add-cart">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&w=400&q=80" alt="Watch" class="product-img">
+                <div class="product-info">
+                    <div class="product-category">Accessories</div>
+                    <h3 class="product-title">Khaalid Signature Watch</h3>
+                    <div class="product-price">$120.00</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-primary w-100 btn-add-cart">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?ixlib=rb-4.0.3&w=400&q=80" alt="Shoes" class="product-img">
+                <div class="product-info">
+                    <div class="product-category">Fashion</div>
+                    <h3 class="product-title">Running Sneakers</h3>
+                    <div class="product-price">$85.00</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-primary w-100 btn-add-cart">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&w=400&q=80" alt="Camera" class="product-img">
+                <div class="product-info">
+                    <div class="product-category">Electronics</div>
+                    <h3 class="product-title">Instax Mini Camera</h3>
+                    <div class="product-price">$75.00</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-primary w-100 btn-add-cart">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1627384113743-6bd5a479fffd?ixlib=rb-4.0.3&w=400&q=80" alt="Cosmetics" class="product-img">
+                <div class="product-info">
+                    <div class="product-category">Beauty</div>
+                    <h3 class="product-title">Luxury Skincare Set</h3>
+                    <div class="product-price">$110.00</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-primary w-100 btn-add-cart">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&w=400&q=80" alt="Red Shoes" class="product-img">
+                <div class="product-info">
+                    <div class="product-category">Fashion</div>
+                    <h3 class="product-title">Nike Red Edition</h3>
+                    <div class="product-price">$140.00</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-primary w-100 btn-add-cart">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pagination -->
+        <div class="text-center mt-4 pt-4">
+            <div class="d-inline-flex gap-2" style="background: white; padding: 10px; border-radius: var(--border-radius); box-shadow: var(--box-shadow);">
+                <button class="btn btn-outline" style="padding: 8px 15px;">Prev</button>
+                <button class="btn btn-primary" style="padding: 8px 15px;">1</button>
+                <button class="btn btn-outline" style="padding: 8px 15px; border-color: transparent;">2</button>
+                <button class="btn btn-outline" style="padding: 8px 15px; border-color: transparent;">3</button>
+                <button class="btn btn-outline" style="padding: 8px 15px;">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo mb-4" style="color: white;">
+                        <i class="fas fa-shopping-cart" style="color: var(--accent-green);"></i>
+                        <div>Khaalid <span style="color: var(--accent-blue);">Store</span></div>
+                    </a>
+                    <p>Building the future of digital commerce. Shop smart, shop online with secure, fast, and reliable services.</p>
+                </div>
+                <!-- Mini footer links to save space in code -->
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Khaalid Online Store. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
